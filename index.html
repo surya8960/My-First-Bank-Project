@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bank Dashboard</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="./login.css">
+</head>
+<body>
+    <main>
+        <section class="secure">
+
+            <form id="form">
+                <div id="msotp"></div>
+                <input type="text" placeholder="Enter You Username " id="user">
+                <div id="usererror">This is userid : admin</div>
+
+                <div class="pe">
+                    <input type="password" name="" id="pass" placeholder="Enter The Password">
+                    <i class="fa-regular fa-eye eye"></i>
+                </div>
+                <div id="passeorror">This is pass : 123456</div>
+                    <div  id="gotp">Genrate OTP</div>
+                    <input type="number" id="otp" placeholder="Enter the otp" >
+                <div class="chap">heloo</div>
+                <input type="text" class="chapter" placeholder="Enter Chapcher">
+
+                <div class="otperror"></div>
+                <button type="submit" id="btn">Login</button>
+
+            </form>
+
+        </section>
+    </main>
+
+    <script src="./login.js"></script>
+
+</body>
+</html>
