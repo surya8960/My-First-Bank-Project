@@ -1,0 +1,251 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+.top {
+  cursor: pointer;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+
+main {
+  height: 100%;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 200px 1fr; /* sidebar fixed + rest full */
+  grid-template-areas: "s m";
+}
+main .sidebar {
+  grid-area: s;
+  background-color: rgba(43, 50, 141, 0.973);
+  width: 100%;
+  height: 105%;
+  align-items: center;
+  justify-content: center;
+  padding-top: 20px;
+}
+main .sidebar div {
+  display: flex;
+  gap: 15px;
+  padding: 2px 10px;
+  border-radius: 20px;
+  padding-top: 30px;
+  transition: box-shadow 0.4s linear 0s;
+}
+main .sidebar div i {
+  font-size: 2rem;
+}
+main .sidebar div h2 {
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+main .sidebar div h2 a {
+  font-weight: 600;
+  text-decoration: none;
+  color: white;
+}
+main .sidebar div:hover {
+  border-radius: 19px;
+  box-shadow: 5px 5px 4px 2px rgb(218, 211, 211);
+}
+main .sidebar .top i {
+  font-size: 3rem;
+}
+main .sidebar .top h2 {
+  font-weight: 600;
+  font-size: 32px;
+  color: rgba(255, 255, 255, 0.829);
+}
+main .sidebar hr {
+  margin-top: 1rem;
+  width: 100%;
+  height: 2px;
+  background-color: rgb(235, 220, 10);
+  opacity: 0.5;
+}
+main .mains {
+  grid-area: m;
+  background-color: rgba(213, 213, 226, 0.979);
+  width: 100%;
+  height: 105%;
+}
+main .mains nav {
+  margin-top: 5px;
+  height: 100px;
+  border-radius: 15px;
+  width: 100%;
+  background-color: rgb(238, 237, 237);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0px 60px;
+}
+main .mains nav .profile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+main .mains nav .profile i {
+  font-size: 1.6rem;
+  cursor: pointer;
+}
+main .mains nav .profile .pro {
+  background-color: rgb(58, 216, 203);
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  justify-content: center;
+}
+main .mains nav .profile .pro h1 {
+  color: rgb(255, 248, 248);
+  font-weight: 500;
+}
+main .ac_type {
+  margin-top: 30px;
+  width: 100%;
+  height: 250px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+main .ac_type div {
+  height: 60%;
+  border-radius: 20px;
+  width: 350px;
+  background-color: rgba(255, 255, 255, 0.842);
+}
+main .ac_type .tb {
+  padding: 0px 20px 10px 0px;
+  display: flex;
+  align-items: center;
+}
+main .ac_type .tb .texts {
+  display: flex;
+  gap: 20px;
+  color: black;
+  flex-direction: column;
+  align-items: flex-start;
+}
+main .ac_type .tb img {
+  width: 100px;
+}
+main .ac_type .tb h4 {
+  font-size: 1.1rem;
+}
+main .ac_type .tb h3 {
+  text-align: center;
+  font-size: 1.3rem;
+}
+main .ac_type .tb p {
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+main .action {
+  width: 100%;
+  height: 485px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+main .action .recent {
+  background-color: rgba(255, 255, 255, 0.842);
+  width: 54%;
+  height: 100%;
+  border-radius: 10px;
+  padding: 20px;
+}
+main .action .recent .top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+main .action .recent .card {
+  border-top: 1px solid rgb(211, 184, 184);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+main .action .recent .card .im {
+  margin-top: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+main .action .recent .card .im .date {
+  font-size: 0.85rem;
+  color: gray;
+  opacity: 0.9;
+}
+main .action .recent .card .im .img {
+  height: 50px;
+  width: 50px;
+  border-radius: 50%;
+  background-color: rgb(179, 216, 250);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main .action .recent .card .im .img i {
+  font-size: 2rem;
+  opacity: 1;
+}
+main .action .quick {
+  background-color: rgba(255, 255, 255, 0.842);
+  width: 35%;
+  height: 100%;
+  border-radius: 10px;
+  padding: 20px;
+}
+main .action .quick .icons {
+  margin-top: 30px;
+  align-items: center;
+}
+main .action .quick .icons, main .action .quick .ico {
+  height: 105px;
+  width: 100%;
+  display: flex;
+  margin-top: 30px;
+}
+main .action .quick .icons .icon, main .action .quick .ico .icon {
+  width: 150px;
+  height: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(123, 191, 255);
+  border-radius: 8px;
+  margin: 1rem;
+}
+main .action .quick .icons .icon i, main .action .quick .ico .icon i {
+  font-size: 3rem;
+}
+
+.mins {
+  color: orangered;
+  font-weight: 500;
+}
+
+.plus {
+  color: rgb(52, 150, 52);
+  font-weight: 500;
+}
+
+.log {
+  margin-top: 20rem;
+}/*# sourceMappingURL=main_bank.css.map */
